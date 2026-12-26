@@ -1,0 +1,7 @@
+@"
+.venv/
+__pycache__/
+*.pyc
+data/jobs.db
+outputs/
+"@ | Set-Content .gitignore -Encoding utf8

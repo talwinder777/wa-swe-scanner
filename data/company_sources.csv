@@ -1,0 +1,16 @@
+company,ats_type,slug_or_url,enabled
+Stripe,greenhouse,stripe,true
+Airbnb,greenhouse,airbnb,true
+Databricks,greenhouse,databricks,true
+Coinbase,greenhouse,coinbase,true
+Robinhood,greenhouse,robinhood,true
+Anthropic,greenhouse,anthropic,true
+Datadog,greenhouse,datadog,true
+Cloudflare,greenhouse,cloudflare,true
+Figma,greenhouse,figma,true
+DoorDash,greenhouse,doordashusa,true
+OpenAI,ashby,openai,true
+Notion,ashby,notion,true
+Ramp,ashby,ramp,true
+Linear,ashby,linear,true
+Perplexity,ashby,perplexity,true
