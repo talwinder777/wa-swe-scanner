@@ -1,0 +1,213 @@
+company,ats_type,slug_or_url,enabled,audit_notes
+Stripe,greenhouse,stripe,true,verified_or_reachable_in_log
+Airbnb,greenhouse,airbnb,true,verified_or_reachable_in_log
+Databricks,greenhouse,databricks,true,verified_or_reachable_in_log
+Coinbase,greenhouse,coinbase,true,verified_or_reachable_in_log
+Robinhood,greenhouse,robinhood,true,verified_or_reachable_in_log
+Anthropic,greenhouse,anthropic,true,verified_or_reachable_in_log
+Datadog,greenhouse,datadog,true,verified_or_reachable_in_log
+Cloudflare,greenhouse,cloudflare,true,verified_or_reachable_in_log
+Figma,greenhouse,figma,true,verified_or_reachable_in_log
+DoorDash,greenhouse,doordashusa,true,verified_or_reachable_in_log
+OpenAI,ashby,openai,true,verified_or_reachable_in_log
+Notion,ashby,notion,true,verified_or_reachable_in_log
+Ramp,ashby,ramp,true,verified_or_reachable_in_log
+Linear,ashby,linear,true,verified_or_reachable_in_log
+Perplexity,ashby,perplexity,true,verified_or_reachable_in_log
+Amazon / AWS,portal,https://www.amazon.jobs/,false,verified_or_reachable_in_log
+Microsoft,portal,https://careers.microsoft.com/,false,verified_or_reachable_in_log
+Meta,portal,https://www.metacareers.com/,false,"needs_browser_check: HTTP 400 at https://www.metacareers.com/ (possible bot protection/403, broken URL, or auth wall)"
+Google,portal,https://www.google.com/about/careers/applications/,false,verified_or_reachable_in_log
+Apple,portal,https://jobs.apple.com/,false,verified_or_reachable_in_log
+NVIDIA,workday,https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite,false,reclassified_from_log (final_url=https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite)
+Oracle (OCI),portal,https://careers.oracle.com/,false,verified_or_reachable_in_log
+Salesforce / Tableau,portal,https://careers.salesforce.com/,false,verified_or_reachable_in_log
+IBM,portal,https://www.ibm.com/careers,false,verified_or_reachable_in_log
+Cisco Systems,portal,https://jobs.cisco.com/,false,verified_or_reachable_in_log
+Intel,portal,https://jobs.intel.com/,false,"kept_portal_check_bot_or_timeout: HTTP 403 at https://corpredirect.intel.com/Redirector/404Redirector.aspx?404;https://jobs.intel.com/ (possible bot protection/403, broken URL, or auth wall)"
+AMD,portal,https://careers.amd.com/,false,kept_portal_check_bot_or_timeout: Timeout after 15s
+Qualcomm,portal,https://careers.qualcomm.com/,false,verified_or_reachable_in_log
+SAP,portal,https://jobs.sap.com/,false,verified_or_reachable_in_log
+Snowflake,portal,https://careers.snowflake.com/,false,verified_or_reachable_in_log
+Scale AI,greenhouse,scaleai,true,verified_or_reachable_in_log
+Cohere,ashby,cohere,true,verified_or_reachable_in_log
+Hugging Face,ashby,huggingface,false,disabled_api_404: HTTP 404 from Ashby API (slug may be wrong or migrated)
+Weights & Biases,ashby,wandb,false,disabled_api_404: HTTP 404 from Ashby API (slug may be wrong or migrated)
+Anyscale,ashby,anyscale,true,verified_or_reachable_in_log
+Modal,ashby,modal,true,verified_or_reachable_in_log
+Together AI,ashby,togetherai,false,disabled_api_404: HTTP 404 from Ashby API (slug may be wrong or migrated)
+Rune Technologies,ashby,runetechnologies,false,disabled_api_404: HTTP 404 from Ashby API (slug may be wrong or migrated)
+Uber,portal,https://www.uber.com/us/en/careers/,false,verified_or_reachable_in_log
+Lyft,greenhouse,lyft,true,verified_or_reachable_in_log
+Snap Inc.,portal,https://careers.snap.com/,false,verified_or_reachable_in_log
+ByteDance / TikTok,portal,https://jobs.bytedance.com/,false,verified_or_reachable_in_log
+Coupang,portal,https://www.coupang.jobs/,false,verified_or_reachable_in_log
+Pinterest,greenhouse,pinterest,true,verified_or_reachable_in_log
+Reddit,greenhouse,reddit,true,verified_or_reachable_in_log
+Discord,greenhouse,discord,true,verified_or_reachable_in_log
+Spotify,portal,https://www.lifeatspotify.com/jobs,false,verified_or_reachable_in_log
+Dropbox,greenhouse,dropbox,true,verified_or_reachable_in_log
+Atlassian,portal,https://www.atlassian.com/company/careers,false,verified_or_reachable_in_log
+LinkedIn,portal,https://careers.linkedin.com/,false,verified_or_reachable_in_log
+Whatnot,ashby,whatnot,false,disabled_api_404: HTTP 404 from Ashby API (slug may be wrong or migrated)
+Instacart,greenhouse,instacart,true,verified_or_reachable_in_log
+Roblox,portal,https://careers.roblox.com/,false,verified_or_reachable_in_log
+Block (Square/Cash App),greenhouse,block,true,verified_or_reachable_in_log
+Chime,greenhouse,chime,true,verified_or_reachable_in_log
+Plaid,ashby,plaid,true,verified_or_reachable_in_log
+Brex,greenhouse,brex,true,verified_or_reachable_in_log
+Affirm,greenhouse,affirm,true,verified_or_reachable_in_log
+Toast,greenhouse,toast,true,verified_or_reachable_in_log
+Remitly,portal,https://careers.remitly.com/,false,verified_or_reachable_in_log
+PitchBook,portal,https://pitchbook.com/about/careers,false,"needs_browser_check: HTTP 403 at https://pitchbook.com/about/careers (possible bot protection/403, broken URL, or auth wall)"
+Credit Acceptance,workday,https://creditacceptance.wd5.myworkdayjobs.com/Credit_Acceptance,false,reclassified_from_log (final_url=https://www.creditacceptance.com/careers)
+SoFi,portal,https://www.sofi.com/careers/,false,verified_or_reachable_in_log
+PayPal,portal,https://careers.pypl.com/,false,verified_or_reachable_in_log
+Intuit,portal,https://www.intuit.com/careers/,false,verified_or_reachable_in_log
+Adyen,portal,https://careers.adyen.com/,false,verified_or_reachable_in_log
+Rippling,ashby,rippling,false,disabled_api_404: HTTP 404 from Ashby API (slug may be wrong or migrated)
+Gusto,greenhouse,gusto,true,verified_or_reachable_in_log
+Mercury,ashby,mercury,true,verified_or_reachable_in_log
+Carta,greenhouse,carta,true,verified_or_reachable_in_log
+Avalara,portal,https://www.avalara.com/us/en/about/jobs.html,false,"needs_browser_check: HTTP 404 at https://www.avalara.com/us/en/about/jobs.html (possible bot protection/403, broken URL, or auth wall)"
+Kraken,ashby,kraken,false,disabled_api_404: HTTP 404 from Ashby API (slug may be wrong or migrated)
+Circle,portal,https://www.circle.com/en/careers,false,verified_or_reachable_in_log
+Gemini (Crypto),portal,https://www.gemini.com/careers,false,verified_or_reachable_in_log
+Wealthfront,lever,wealthfront,false,reclassified_from_log (final_url=https://www.wealthfront.com/careers)
+Marqeta,greenhouse,marqeta,false,disabled_api_404: HTTP 404 from Greenhouse API (slug may be wrong or migrated)
+Klarna,portal,https://www.klarna.com/careers/,false,verified_or_reachable_in_log
+Confluent,portal,https://careers.confluent.io/,false,verified_or_reachable_in_log
+HashiCorp,portal,https://www.hashicorp.com/careers,false,verified_or_reachable_in_log
+GitHub,portal,https://github.com/github-outreach/careers-site-unavailable,false,log_detected_icims_statuspage_on_unavailable_redirect
+GitLab,greenhouse,gitlab,true,verified_or_reachable_in_log
+MongoDB,portal,https://www.mongodb.com/careers,false,verified_or_reachable_in_log
+Elastic,greenhouse,elastic,true,verified_or_reachable_in_log
+Grafana Labs,ashby,grafanalabs,false,disabled_api_404: HTTP 404 from Ashby API (slug may be wrong or migrated)
+Supabase,ashby,supabase,true,verified_or_reachable_in_log
+Vercel,ashby,vercel,true,verified_or_reachable_in_log
+PlanetScale,ashby,planetscale,false,disabled_api_404: HTTP 404 from Ashby API (slug may be wrong or migrated)
+Cockroach Labs,greenhouse,cockroachlabs,true,verified_or_reachable_in_log
+ClickHouse,ashby,clickhouse,true,verified_or_reachable_in_log
+Temporal Technologies,ashby,temporal,true,verified_or_reachable_in_log
+Twilio,greenhouse,twilio,true,verified_or_reachable_in_log
+Fastly,greenhouse,fastly,true,verified_or_reachable_in_log
+Akamai,portal,https://www.akamai.com/careers,false,"needs_browser_check: HTTP 403 at https://www.akamai.com/careers (possible bot protection/403, broken URL, or auth wall)"
+F5,workday,https://ffive.wd5.myworkdayjobs.com/f5jobs,false,reclassified_from_log (final_url=https://www.f5.com/company/careers)
+Arista Networks,portal,https://www.arista.com/en/careers,false,"needs_browser_check: HTTP 406 at https://www.arista.com/en/careers (possible bot protection/403, broken URL, or auth wall)"
+DigitalOcean,greenhouse,digitalocean,false,disabled_api_404: HTTP 404 from Greenhouse API (slug may be wrong or migrated)
+Netlify,greenhouse,netlify,true,verified_or_reachable_in_log
+Samsara,greenhouse,samsara,true,verified_or_reachable_in_log
+Sentry,ashby,sentry,true,verified_or_reachable_in_log
+LaunchDarkly,greenhouse,launchdarkly,true,verified_or_reachable_in_log
+Airtable,greenhouse,airtable,true,verified_or_reachable_in_log
+Miro,ashby,miro,true,verified_or_reachable_in_log
+Retool,greenhouse,retool,false,disabled_api_404: HTTP 404 from Greenhouse API (slug may be wrong or migrated)
+Postman,ashby,postman,false,disabled_api_404: HTTP 404 from Ashby API (slug may be wrong or migrated)
+Databento,ashby,databento,false,disabled_api_404: HTTP 404 from Ashby API (slug may be wrong or migrated)
+Tigris Data,ashby,tigrisdata,false,disabled_api_404: HTTP 404 from Ashby API (slug may be wrong or migrated)
+dbt Labs,greenhouse,dbtlabs,false,disabled_api_404: HTTP 404 from Greenhouse API (slug may be wrong or migrated)
+Astronomer,greenhouse,astronomer,false,disabled_api_404: HTTP 404 from Greenhouse API (slug may be wrong or migrated)
+CrowdStrike,workday,https://crowdstrike.wd5.myworkdayjobs.com/crowdstrikecareers,false,reclassified_from_log (final_url=https://www.crowdstrike.com/en-us/careers/)
+Okta (Auth0),greenhouse,okta,true,verified_or_reachable_in_log
+Palo Alto Networks,portal,https://jobs.paloaltonetworks.com/,false,verified_or_reachable_in_log
+Zscaler,greenhouse,zscaler,true,verified_or_reachable_in_log
+SentinelOne,portal,https://www.sentinelone.com/jobs/,false,verified_or_reachable_in_log
+Wiz,ashby,wiz,true,verified_or_reachable_in_log
+Snyk,ashby,snyk,true,verified_or_reachable_in_log
+1Password,ashby,1password,true,verified_or_reachable_in_log
+Chainguard,greenhouse,chainguard,true,verified_or_reachable_in_log
+Tanium,portal,https://www.tanium.com/careers/,false,verified_or_reachable_in_log
+Rubrik,greenhouse,rubrik,true,verified_or_reachable_in_log
+Vanta,ashby,vanta,true,verified_or_reachable_in_log
+Drata,ashby,drata,true,verified_or_reachable_in_log
+ExtraHop,greenhouse,extrahop,false,disabled_api_404: HTTP 404 from Greenhouse API (slug may be wrong or migrated)
+WatchGuard,portal,https://www.watchguard.com/wgrd-about/careers,false,"needs_browser_check: HTTP 404 at https://www.watchguard.com/wgrd-about/careers (possible bot protection/403, broken URL, or auth wall)"
+NetSkope,portal,https://www.netskope.com/company/careers,false,verified_or_reachable_in_log
+Huntress,ashby,huntress,false,disabled_api_404: HTTP 404 from Ashby API (slug may be wrong or migrated)
+Fortinet / Lacework,portal,https://www.fortinet.com/corporate/careers,false,verified_or_reachable_in_log
+Expedia Group,workday,https://expedia.wd108.myworkdayjobs.com/en-US/search/introduceYourself,false,reclassified_from_log (final_url=https://careers.expediagroup.com/)
+Zillow,portal,https://www.zillow.com/careers/,false,"needs_browser_check: HTTP 403 at https://www.zillow.com/careers/ (possible bot protection/403, broken URL, or auth wall)"
+Redfin,portal,https://careers.rocket.com/teams/real-estate/,false,"kept_portal_check_bot_or_timeout: HTTP 403 at https://careers.rocket.com/teams/real-estate/ (possible bot protection/403, broken URL, or auth wall)"
+Smartsheet,greenhouse,smartsheet,true,verified_or_reachable_in_log
+T-Mobile,workday,https://tmobile.wd1.myworkdayjobs.com/External/job/Overland-Park-Kansas/XMLNAME-2027-Summer-Human-Resources---Workplace-Experience-Internship_REQ375880/apply,false,reclassified_from_log (final_url=https://careers.t-mobile.com/)
+Nordstrom Technology,workday,https://nordstrom.wd501.myworkdayjobs.com/nordstrom_careers/job/Lynnwood-WA/Retail-Sales-Floor-Support---Golde-Creek-Plaza-Rack_R-904881,false,reclassified_from_log (final_url=https://careers.nordstrom.com/)
+Starbucks Technology,portal,https://careers.starbucks.com/,false,verified_or_reachable_in_log
+Highspot,greenhouse,highspot,false,disabled_api_404: HTTP 404 from Greenhouse API (slug may be wrong or migrated)
+Outreach,greenhouse,outreach,false,disabled_api_404: HTTP 404 from Greenhouse API (slug may be wrong or migrated)
+Chewy,portal,https://careers.chewy.com/,false,verified_or_reachable_in_log
+Qualtrics,portal,https://www.qualtrics.com/careers/,false,verified_or_reachable_in_log
+DocuSign,portal,https://careers.docusign.com/,false,verified_or_reachable_in_log
+Costco IT,portal,https://www.costco.com/jobs.html,false,verified_or_reachable_in_log
+PACCAR,portal,https://www.paccar.com/careers/,false,verified_or_reachable_in_log
+Disney (ESPN / Streaming),portal,https://jobs.disneycareers.com/,false,verified_or_reachable_in_log
+REI,portal,https://www.rei.jobs/,false,kept_portal_check_bot_or_timeout: Timeout after 15s
+Axon,portal,https://www.axon.com/careers,false,"needs_browser_check: HTTP 403 at https://www.axon.com/careers (possible bot protection/403, broken URL, or auth wall)"
+Kymeta,portal,https://www.kymetacorp.com/careers/,false,verified_or_reachable_in_log
+Aerojet / L3Harris,portal,https://careers.l3harris.com/,false,verified_or_reachable_in_log
+GE Vernova,workday,https://gevernova.wd5.myworkdayjobs.com/Vernova_ExternalSite/job/Schenectady/Manufacturing-Worker---Assembler_R5063036-2/apply,false,reclassified_from_log (final_url=https://careers.gevernova.com/)
+Adobe,portal,https://careers.adobe.com/,false,verified_or_reachable_in_log
+ServiceNow,portal,https://careers.servicenow.com/,false,verified_or_reachable_in_log
+Workday,workday,https://workday.wd5.myworkdayjobs.com/Workday/?source=Careers_Website,false,reclassified_from_log (final_url=https://www.workday.com/en-us/company/careers/overview.html)
+HubSpot,portal,https://www.hubspot.com/careers,false,verified_or_reachable_in_log
+Shopify,portal,https://www.shopify.com/careers,false,verified_or_reachable_in_log
+Zoom,portal,https://careers.zoom.us/,false,"kept_portal_check_bot_or_timeout: SSLError: HTTPSConnectionPool(host='careers.zoom.us', port=443): Max retries exceeded with url: / (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: self-signed certificate (_ssl.c:1010)')))"
+Box,portal,https://careers.box.com/,false,verified_or_reachable_in_log
+Asana,greenhouse,asana,true,verified_or_reachable_in_log
+PagerDuty,greenhouse,pagerduty,true,verified_or_reachable_in_log
+New Relic,portal,https://newrelic.com/about/careers,false,verified_or_reachable_in_log
+Amplitude,greenhouse,amplitude,false,disabled_api_404: HTTP 404 from Greenhouse API (slug may be wrong or migrated)
+Mixpanel,greenhouse,mixpanel,true,verified_or_reachable_in_log
+Braze,greenhouse,braze,true,verified_or_reachable_in_log
+Klaviyo,greenhouse,klaviyo,true,verified_or_reachable_in_log
+Procore,portal,https://careers.procore.com/,false,verified_or_reachable_in_log
+ServiceTitan,portal,https://www.servicetitan.com/careers,false,verified_or_reachable_in_log
+SpaceX (Starlink),portal,https://www.spacex.com/careers,false,verified_or_reachable_in_log
+Blue Origin,portal,https://www.blueorigin.com/careers,false,verified_or_reachable_in_log
+Zoox,portal,https://zoox.com/careers,false,verified_or_reachable_in_log
+Amazon Kuiper,portal,https://www.amazon.jobs/en/teams/project-kuiper,false,verified_or_reachable_in_log
+Boeing,workday,https://boeing.wd1.myworkdayjobs.com/en-US/EXTERNAL_CAREERS/login,false,reclassified_from_log (final_url=https://jobs.boeing.com/)
+Relativity Space,greenhouse,relativity,true,verified_or_reachable_in_log
+Anduril Industries,greenhouse,andurilindustries,true,verified_or_reachable_in_log
+Shield AI,ashby,shieldai,false,disabled_api_404: HTTP 404 from Ashby API (slug may be wrong or migrated)
+Waymo,portal,https://waymo.com/careers/,false,verified_or_reachable_in_log
+Nuro,greenhouse,nuro,true,verified_or_reachable_in_log
+Aurora,greenhouse,aurorainnovation,false,disabled_api_404: HTTP 404 from Greenhouse API (slug may be wrong or migrated)
+Zipline,greenhouse,flyzipline,true,verified_or_reachable_in_log
+Stoke Space,ashby,stokespace,false,disabled_api_404: HTTP 404 from Ashby API (slug may be wrong or migrated)
+Starfish Space,ashby,starfishspace,false,disabled_api_404: HTTP 404 from Ashby API (slug may be wrong or migrated)
+Valve,portal,https://www.valvesoftware.com/en/jobs,false,verified_or_reachable_in_log
+Bungie,portal,https://careers.bungie.com/,false,verified_or_reachable_in_log
+Nintendo of America,portal,https://careers.nintendo.com/,false,verified_or_reachable_in_log
+Unity Technologies,portal,https://careers.unity.com/,false,verified_or_reachable_in_log
+Epic Games,greenhouse,epicgames,true,verified_or_reachable_in_log
+Riot Games,greenhouse,riotgames,true,verified_or_reachable_in_log
+Warner Bros. Games,portal,https://www.warnerbrosgames.com/,false,verified_or_reachable_in_log
+Electronic Arts (EA),portal,https://www.ea.com/careers,false,verified_or_reachable_in_log
+Wizards of the Coast,greenhouse,hasbro,true,reclassified_from_log (final_url=https://company.wizards.com/en/careers)
+Niantic,greenhouse,nianticlabs,false,disabled_api_404: HTTP 404 from Greenhouse API (slug may be wrong or migrated)
+Netflix,portal,https://explore.jobs.netflix.net/careers,false,verified_or_reachable_in_log
+Twitch,portal,https://www.twitch.tv/jobs/,false,verified_or_reachable_in_log
+PlayStation (SIE),greenhouse,siei,true,reclassified_from_log (final_url=https://careers.playstation.com/)
+Hulu / Disney Streaming,portal,https://jobs.disneycareers.com/,false,verified_or_reachable_in_log
+Providence Digital,portal,https://providence.jobs/,false,verified_or_reachable_in_log
+Flatiron Health,greenhouse,flatironhealth,true,verified_or_reachable_in_log
+Oscar Health,greenhouse,oscar,true,verified_or_reachable_in_log
+Ro,greenhouse,ro,false,disabled_api_404: HTTP 404 from Greenhouse API (slug may be wrong or migrated)
+Headspace,greenhouse,headspace,false,disabled_api_404: HTTP 404 from Greenhouse API (slug may be wrong or migrated)
+Calm,greenhouse,calm,true,verified_or_reachable_in_log
+Tempus AI,workday,https://tempus.wd5.myworkdayjobs.com/Tempus_Careers,false,reclassified_from_log (final_url=https://www.tempus.com/about-us/#careers)
+Adaptive Biotechnologies,portal,https://www.adaptivebiotech.com/careers/,false,"needs_browser_check: HTTP 404 at https://www.adaptivebiotech.com/careers/ (possible bot protection/403, broken URL, or auth wall)"
+Sana Biotechnology,portal,https://sana.com/careers/,false,verified_or_reachable_in_log
+Seagen / Pfizer,portal,https://www.pfizer.com/about/careers,false,"needs_browser_check: HTTP 403 at https://www.pfizer.com/about/careers (possible bot protection/403, broken URL, or auth wall)"
+Accolade,portal,https://www.accolade.com/careers/,false,verified_or_reachable_in_log
+Zocdoc,portal,https://www.zocdoc.com/careers/,false,"needs_browser_check: HTTP 403 at https://www.zocdoc.com/careers/ (possible bot protection/403, broken URL, or auth wall)"
+The Trade Desk,portal,https://careers.thetradedesk.com/,false,verified_or_reachable_in_log
+Liftoff,greenhouse,liftoff,true,verified_or_reachable_in_log
+AppLovin,greenhouse,applovin,true,verified_or_reachable_in_log
+Etsy,portal,https://careers.etsy.com/,false,verified_or_reachable_in_log
+eBay,portal,https://jobs.ebayinc.com/,false,"needs_browser_check: HTTP 403 at https://careers.ebayinc.com/ (possible bot protection/403, broken URL, or auth wall)"
+Wayfair,portal,https://www.aboutwayfair.com/careers,false,verified_or_reachable_in_log
+Flexport,greenhouse,flexport,true,verified_or_reachable_in_log
+Rover,greenhouse,rover,false,disabled_api_404: HTTP 404 from Greenhouse API (slug may be wrong or migrated)
+Faire,greenhouse,faire,true,verified_or_reachable_in_log
+Poshmark,greenhouse,poshmark,true,verified_or_reachable_in_log

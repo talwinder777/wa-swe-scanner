@@ -1,0 +1,213 @@
+company,ats_type,slug_or_url,enabled
+Stripe,greenhouse,stripe,true
+Airbnb,greenhouse,airbnb,true
+Databricks,greenhouse,databricks,true
+Coinbase,greenhouse,coinbase,true
+Robinhood,greenhouse,robinhood,true
+Anthropic,greenhouse,anthropic,true
+Datadog,greenhouse,datadog,true
+Cloudflare,greenhouse,cloudflare,true
+Figma,greenhouse,figma,true
+DoorDash,greenhouse,doordashusa,true
+OpenAI,ashby,openai,true
+Notion,ashby,notion,true
+Ramp,ashby,ramp,true
+Linear,ashby,linear,true
+Perplexity,ashby,perplexity,true
+Amazon / AWS,portal,https://www.amazon.jobs/,true
+Microsoft,portal,https://careers.microsoft.com/,true
+Meta,portal,https://www.metacareers.com/,true
+Google,portal,https://www.google.com/about/careers/applications/,true
+Apple,portal,https://jobs.apple.com/,true
+NVIDIA,portal,https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite,true
+Oracle (OCI),portal,https://careers.oracle.com/,true
+Salesforce / Tableau,portal,https://careers.salesforce.com/,true
+IBM,portal,https://www.ibm.com/careers,true
+Cisco Systems,portal,https://jobs.cisco.com/,true
+Intel,portal,https://jobs.intel.com/,true
+AMD,portal,https://careers.amd.com/,true
+Qualcomm,portal,https://careers.qualcomm.com/,true
+SAP,portal,https://jobs.sap.com/,true
+Snowflake,portal,https://careers.snowflake.com/,true
+Scale AI,greenhouse,scaleai,true
+Cohere,ashby,cohere,true
+Hugging Face,ashby,huggingface,true
+Weights & Biases,ashby,wandb,true
+Anyscale,ashby,anyscale,true
+Modal,ashby,modal,true
+Together AI,ashby,togetherai,true
+Rune Technologies,ashby,runetechnologies,true
+Uber,portal,https://www.uber.com/us/en/careers/,true
+Lyft,greenhouse,lyft,true
+Snap Inc.,portal,https://careers.snap.com/,true
+ByteDance / TikTok,portal,https://jobs.bytedance.com/,true
+Coupang,portal,https://www.coupang.jobs/,true
+Pinterest,greenhouse,pinterest,true
+Reddit,greenhouse,reddit,true
+Discord,greenhouse,discord,true
+Spotify,portal,https://www.lifeatspotify.com/jobs,true
+Dropbox,greenhouse,dropbox,true
+Atlassian,portal,https://www.atlassian.com/company/careers,true
+LinkedIn,portal,https://careers.linkedin.com/,true
+Whatnot,ashby,whatnot,true
+Instacart,greenhouse,instacart,true
+Roblox,portal,https://careers.roblox.com/,true
+Block (Square/Cash App),greenhouse,block,true
+Chime,greenhouse,chime,true
+Plaid,ashby,plaid,true
+Brex,greenhouse,brex,true
+Affirm,greenhouse,affirm,true
+Toast,greenhouse,toast,true
+Remitly,portal,https://careers.remitly.com/,true
+PitchBook,portal,https://pitchbook.com/about/careers,true
+Credit Acceptance,portal,https://www.creditacceptance.com/careers,true
+SoFi,portal,https://www.sofi.com/careers/,true
+PayPal,portal,https://careers.pypl.com/,true
+Intuit,portal,https://www.intuit.com/careers/,true
+Adyen,portal,https://careers.adyen.com/,true
+Rippling,ashby,rippling,true
+Gusto,greenhouse,gusto,true
+Mercury,ashby,mercury,true
+Carta,greenhouse,carta,true
+Avalara,portal,https://www.avalara.com/us/en/about/jobs.html,true
+Kraken,ashby,kraken,true
+Circle,portal,https://www.circle.com/en/careers,true
+Gemini (Crypto),portal,https://www.gemini.com/careers,true
+Wealthfront,portal,https://www.wealthfront.com/careers,true
+Marqeta,greenhouse,marqeta,true
+Klarna,portal,https://www.klarna.com/careers/,true
+Confluent,portal,https://careers.confluent.io/,true
+HashiCorp,portal,https://www.hashicorp.com/careers,true
+GitHub,portal,https://www.github.careers/,true
+GitLab,greenhouse,gitlab,true
+MongoDB,portal,https://www.mongodb.com/careers,true
+Elastic,greenhouse,elastic,true
+Grafana Labs,ashby,grafanalabs,true
+Supabase,ashby,supabase,true
+Vercel,ashby,vercel,true
+PlanetScale,ashby,planetscale,true
+Cockroach Labs,greenhouse,cockroachlabs,true
+ClickHouse,ashby,clickhouse,true
+Temporal Technologies,ashby,temporal,true
+Twilio,greenhouse,twilio,true
+Fastly,greenhouse,fastly,true
+Akamai,portal,https://www.akamai.com/careers,true
+F5,portal,https://www.f5.com/company/careers,true
+Arista Networks,portal,https://www.arista.com/en/careers,true
+DigitalOcean,greenhouse,digitalocean,true
+Netlify,greenhouse,netlify,true
+Samsara,greenhouse,samsara,true
+Sentry,ashby,sentry,true
+LaunchDarkly,greenhouse,launchdarkly,true
+Airtable,greenhouse,airtable,true
+Miro,ashby,miro,true
+Retool,greenhouse,retool,true
+Postman,ashby,postman,true
+Databento,ashby,databento,true
+Tigris Data,ashby,tigrisdata,true
+dbt Labs,greenhouse,dbtlabs,true
+Astronomer,greenhouse,astronomer,true
+CrowdStrike,portal,https://www.crowdstrike.com/careers/,true
+Okta (Auth0),greenhouse,okta,true
+Palo Alto Networks,portal,https://jobs.paloaltonetworks.com/,true
+Zscaler,greenhouse,zscaler,true
+SentinelOne,portal,https://www.sentinelone.com/jobs/,true
+Wiz,ashby,wiz,true
+Snyk,ashby,snyk,true
+1Password,ashby,1password,true
+Chainguard,greenhouse,chainguard,true
+Tanium,portal,https://www.tanium.com/careers/,true
+Rubrik,greenhouse,rubrik,true
+Vanta,ashby,vanta,true
+Drata,ashby,drata,true
+ExtraHop,greenhouse,extrahop,true
+WatchGuard,portal,https://www.watchguard.com/wgrd-about/careers,true
+NetSkope,portal,https://www.netskope.com/company/careers,true
+Huntress,ashby,huntress,true
+Fortinet / Lacework,portal,https://www.fortinet.com/corporate/careers,true
+Expedia Group,portal,https://careers.expediagroup.com/,true
+Zillow,portal,https://www.zillow.com/careers/,true
+Redfin,portal,https://www.redfin.com/about/jobs,true
+Smartsheet,greenhouse,smartsheet,true
+T-Mobile,portal,https://careers.t-mobile.com/,true
+Nordstrom Technology,portal,https://careers.nordstrom.com/,true
+Starbucks Technology,portal,https://careers.starbucks.com/,true
+Highspot,greenhouse,highspot,true
+Outreach,greenhouse,outreach,true
+Chewy,portal,https://careers.chewy.com/,true
+Qualtrics,portal,https://www.qualtrics.com/careers/,true
+DocuSign,portal,https://careers.docusign.com/,true
+Costco IT,portal,https://www.costco.com/jobs.html,true
+PACCAR,portal,https://www.paccar.com/careers/,true
+Disney (ESPN / Streaming),portal,https://jobs.disneycareers.com/,true
+REI,portal,https://www.rei.jobs/,true
+Axon,portal,https://www.axon.com/careers,true
+Kymeta,portal,https://www.kymetacorp.com/careers/,true
+Aerojet / L3Harris,portal,https://careers.l3harris.com/,true
+GE Vernova,portal,https://careers.gevernova.com/,true
+Adobe,portal,https://careers.adobe.com/,true
+ServiceNow,portal,https://careers.servicenow.com/,true
+Workday,portal,https://www.workday.com/en-us/company/careers.html,true
+HubSpot,portal,https://www.hubspot.com/careers,true
+Shopify,portal,https://www.shopify.com/careers,true
+Zoom,portal,https://careers.zoom.us/,true
+Box,portal,https://careers.box.com/,true
+Asana,greenhouse,asana,true
+PagerDuty,greenhouse,pagerduty,true
+New Relic,portal,https://newrelic.com/about/careers,true
+Amplitude,greenhouse,amplitude,true
+Mixpanel,greenhouse,mixpanel,true
+Braze,greenhouse,braze,true
+Klaviyo,greenhouse,klaviyo,true
+Procore,portal,https://careers.procore.com/,true
+ServiceTitan,portal,https://www.servicetitan.com/careers,true
+SpaceX (Starlink),portal,https://www.spacex.com/careers,true
+Blue Origin,portal,https://www.blueorigin.com/careers,true
+Zoox,portal,https://zoox.com/careers,true
+Amazon Kuiper,portal,https://www.amazon.jobs/en/teams/project-kuiper,true
+Boeing,portal,https://jobs.boeing.com/,true
+Relativity Space,greenhouse,relativity,true
+Anduril Industries,greenhouse,andurilindustries,true
+Shield AI,ashby,shieldai,true
+Waymo,portal,https://waymo.com/careers/,true
+Nuro,greenhouse,nuro,true
+Aurora,greenhouse,aurorainnovation,true
+Zipline,greenhouse,flyzipline,true
+Stoke Space,ashby,stokespace,true
+Starfish Space,ashby,starfishspace,true
+Valve,portal,https://www.valvesoftware.com/en/jobs,true
+Bungie,portal,https://careers.bungie.com/,true
+Nintendo of America,portal,https://careers.nintendo.com/,true
+Unity Technologies,portal,https://careers.unity.com/,true
+Epic Games,greenhouse,epicgames,true
+Riot Games,greenhouse,riotgames,true
+Warner Bros. Games,portal,https://www.warnerbrosgames.com/,true
+Electronic Arts (EA),portal,https://www.ea.com/careers,true
+Wizards of the Coast,portal,https://company.wizards.com/en/careers,true
+Niantic,greenhouse,nianticlabs,true
+Netflix,portal,https://explore.jobs.netflix.net/careers,true
+Twitch,portal,https://www.twitch.tv/jobs/,true
+PlayStation (SIE),portal,https://www.playstation.com/en-us/corporate/playstation-careers/,true
+Hulu / Disney Streaming,portal,https://jobs.disneycareers.com/,true
+Providence Digital,portal,https://providence.jobs/,true
+Flatiron Health,greenhouse,flatironhealth,true
+Oscar Health,greenhouse,oscar,true
+Ro,greenhouse,ro,true
+Headspace,greenhouse,headspace,true
+Calm,greenhouse,calm,true
+Tempus AI,portal,https://www.tempus.com/careers/,true
+Adaptive Biotechnologies,portal,https://www.adaptivebiotech.com/careers/,true
+Sana Biotechnology,portal,https://sana.com/careers/,true
+Seagen / Pfizer,portal,https://www.pfizer.com/about/careers,true
+Accolade,portal,https://www.accolade.com/careers/,true
+Zocdoc,portal,https://www.zocdoc.com/careers/,true
+The Trade Desk,portal,https://careers.thetradedesk.com/,true
+Liftoff,greenhouse,liftoff,true
+AppLovin,greenhouse,applovin,true
+Etsy,portal,https://careers.etsy.com/,true
+eBay,portal,https://jobs.ebayinc.com/,true
+Wayfair,portal,https://www.aboutwayfair.com/careers,true
+Flexport,greenhouse,flexport,true
+Rover,greenhouse,rover,true
+Faire,greenhouse,faire,true
+Poshmark,greenhouse,poshmark,true

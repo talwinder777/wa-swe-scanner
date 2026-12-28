@@ -8,7 +8,7 @@ from db import init_db, is_new_job, save_job
 from fetchers.ats import fetch_ashby, fetch_greenhouse
 from rank_ollama import score_job
 
-SOURCES_CSV = Path("data/company_sources.csv")
+SOURCES_CSV = Path("data/company_sources_final-v3.csv")
 OUTPUT_DIR = Path("outputs")
 
 # Deterministic title filters (runs before Ollama to save GPU cycles)
@@ -17,7 +17,28 @@ INCLUDE_TITLE = re.compile(
     re.IGNORECASE,
 )
 EXCLUDE_TITLE = re.compile(
-    r"\b(intern|internship|new grad|university|manager|director|vp|head of|sales|recruiter|qa|test engineer)\b",
+    r"\b("
+    r"intern|internship|new grad|university|"
+    r"sales|account executive|account manager|client partner|client account|"
+    r"specialist seller|seller|sdr|bdr|customer success|"
+    r"recruiter|recruiting|talent acquisition|talent partner|"
+    r"legal|counsel|finance|accountant|accounting|"
+    r"marketing|strategist|strategic projects|scrum master|"
+    r"strategy & operations|operations associate|operations specialist|"
+    r"business operations|sales operations|people operations|revenue operations|"
+    r"data scientist|data analyst|business analyst|"
+    r"qa|test engineer"
+    r")\b",
+    re.IGNORECASE,
+)
+# Exclude management titles unless the title clearly names an IC engineering role
+# (e.g. keep "Frontend Engineer, Ads Campaign Manager", drop "Engineering Manager").
+MANAGEMENT_TITLE = re.compile(
+    r"\b(managers?|directors?|vps?|vice president|head of|chief)\b",
+    re.IGNORECASE,
+)
+IC_ENGINEERING_TITLE = re.compile(
+    r"\b(engineer|developer|swe|sde|architect)\b",
     re.IGNORECASE,
 )
 LOCATION_MATCH = re.compile(
@@ -30,6 +51,8 @@ def passes_filters(job: dict) -> bool:
     title = job.get("title", "")
     location = job.get("location", "")
     if EXCLUDE_TITLE.search(title):
+        return False
+    if MANAGEMENT_TITLE.search(title) and not IC_ENGINEERING_TITLE.search(title):
         return False
     # if not INCLUDE_TITLE.search(title):
     #     return False
