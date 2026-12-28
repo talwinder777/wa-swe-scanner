@@ -18,7 +18,7 @@ Amazon / AWS,portal,https://www.amazon.jobs/,false,verified_or_reachable_in_log
 Microsoft,portal,https://careers.microsoft.com/,false,verified_or_reachable_in_log
 Meta,portal,https://www.metacareers.com/,false,"needs_browser_check: HTTP 400 at https://www.metacareers.com/ (possible bot protection/403, broken URL, or auth wall)"
 Google,portal,https://www.google.com/about/careers/applications/,false,verified_or_reachable_in_log
-Apple,portal,https://jobs.apple.com/,false,verified_or_reachable_in_log
+Apple,apple,apple,true,verified_or_reachable_in_log
 NVIDIA,workday,https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite,false,reclassified_from_log (final_url=https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite)
 Oracle (OCI),portal,https://careers.oracle.com/,false,verified_or_reachable_in_log
 Salesforce / Tableau,portal,https://careers.salesforce.com/,false,verified_or_reachable_in_log
