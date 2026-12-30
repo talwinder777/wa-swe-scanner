@@ -5,6 +5,8 @@ from datetime import datetime, timedelta, timezone
 
 import httpx
 
+from fetchers.workday import fetch_workday as _fetch_workday
+
 APPLE_BASE = "https://jobs.apple.com"
 APPLE_SEARCH_URL = f"{APPLE_BASE}/api/v1/search"
 APPLE_DETAILS_URL = f"{APPLE_BASE}/api/v1/jobDetails"
@@ -193,6 +195,19 @@ def fetch_apple(company: str, slug: str, hours: int = 24) -> list[dict]:
             })
             time.sleep(0.3)  # keep pacing polite
 
+    return jobs
+
+
+def fetch_workday(company: str, slug: str, hours: int = 24) -> list[dict]:
+    started = time.perf_counter()
+    try:
+        jobs = _fetch_workday(company, slug, hours=hours)
+    except Exception as exc:
+        elapsed = time.perf_counter() - started
+        print(f"[WARN] Workday {company}: failed after {elapsed:.2f}s ({exc})")
+        raise
+    elapsed = time.perf_counter() - started
+    print(f"[INFO] Workday {company}: fetched {len(jobs)} jobs in {elapsed:.2f}s")
     return jobs
 
 

@@ -19,12 +19,12 @@ Microsoft,portal,https://careers.microsoft.com/,false,verified_or_reachable_in_l
 Meta,portal,https://www.metacareers.com/,false,"needs_browser_check: HTTP 400 at https://www.metacareers.com/ (possible bot protection/403, broken URL, or auth wall)"
 Google,portal,https://www.google.com/about/careers/applications/,false,verified_or_reachable_in_log
 Apple,apple,apple,true,verified_or_reachable_in_log
-NVIDIA,workday,https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite,false,reclassified_from_log (final_url=https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite)
+NVIDIA,workday,https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite,true,verified_workday
 Oracle (OCI),portal,https://careers.oracle.com/,false,verified_or_reachable_in_log
-Salesforce / Tableau,portal,https://careers.salesforce.com/,false,verified_or_reachable_in_log
+Salesforce / Tableau,workday,https://salesforce.wd12.myworkdayjobs.com/External_Career_Site,true,verified_workday
 IBM,portal,https://www.ibm.com/careers,false,verified_or_reachable_in_log
 Cisco Systems,portal,https://jobs.cisco.com/,false,verified_or_reachable_in_log
-Intel,portal,https://jobs.intel.com/,false,"kept_portal_check_bot_or_timeout: HTTP 403 at https://corpredirect.intel.com/Redirector/404Redirector.aspx?404;https://jobs.intel.com/ (possible bot protection/403, broken URL, or auth wall)"
+Intel,workday,https://intel.wd1.myworkdayjobs.com/External,true,verified_workday
 AMD,portal,https://careers.amd.com/,false,kept_portal_check_bot_or_timeout: Timeout after 15s
 Qualcomm,portal,https://careers.qualcomm.com/,false,verified_or_reachable_in_log
 SAP,portal,https://jobs.sap.com/,false,verified_or_reachable_in_log
@@ -39,7 +39,7 @@ Together AI,ashby,togetherai,false,disabled_api_404: HTTP 404 from Ashby API (sl
 Rune Technologies,ashby,runetechnologies,false,disabled_api_404: HTTP 404 from Ashby API (slug may be wrong or migrated)
 Uber,portal,https://www.uber.com/us/en/careers/,false,verified_or_reachable_in_log
 Lyft,greenhouse,lyft,true,verified_or_reachable_in_log
-Snap Inc.,portal,https://careers.snap.com/,false,verified_or_reachable_in_log
+Snap Inc.,workday,https://snapchat.wd1.myworkdayjobs.com/snap,true,verified_workday
 ByteDance / TikTok,portal,https://jobs.bytedance.com/,false,verified_or_reachable_in_log
 Coupang,portal,https://www.coupang.jobs/,false,verified_or_reachable_in_log
 Pinterest,greenhouse,pinterest,true,verified_or_reachable_in_log
@@ -58,20 +58,20 @@ Plaid,ashby,plaid,true,verified_or_reachable_in_log
 Brex,greenhouse,brex,true,verified_or_reachable_in_log
 Affirm,greenhouse,affirm,true,verified_or_reachable_in_log
 Toast,greenhouse,toast,true,verified_or_reachable_in_log
-Remitly,portal,https://careers.remitly.com/,false,verified_or_reachable_in_log
+Remitly,workday,https://remitly.wd5.myworkdayjobs.com/Remitly_Careers,true,verified_workday
 PitchBook,portal,https://pitchbook.com/about/careers,false,"needs_browser_check: HTTP 403 at https://pitchbook.com/about/careers (possible bot protection/403, broken URL, or auth wall)"
-Credit Acceptance,workday,https://creditacceptance.wd5.myworkdayjobs.com/Credit_Acceptance,false,reclassified_from_log (final_url=https://www.creditacceptance.com/careers)
+Credit Acceptance,workday,https://creditacceptance.wd5.myworkdayjobs.com/Credit_Acceptance,true,verified_workday
 SoFi,portal,https://www.sofi.com/careers/,false,verified_or_reachable_in_log
-PayPal,portal,https://careers.pypl.com/,false,verified_or_reachable_in_log
+PayPal,workday,https://paypal.wd1.myworkdayjobs.com/jobs,true,verified_workday
 Intuit,portal,https://www.intuit.com/careers/,false,verified_or_reachable_in_log
 Adyen,portal,https://careers.adyen.com/,false,verified_or_reachable_in_log
 Rippling,ashby,rippling,false,disabled_api_404: HTTP 404 from Ashby API (slug may be wrong or migrated)
 Gusto,greenhouse,gusto,true,verified_or_reachable_in_log
 Mercury,ashby,mercury,true,verified_or_reachable_in_log
 Carta,greenhouse,carta,true,verified_or_reachable_in_log
-Avalara,portal,https://www.avalara.com/us/en/about/jobs.html,false,"needs_browser_check: HTTP 404 at https://www.avalara.com/us/en/about/jobs.html (possible bot protection/403, broken URL, or auth wall)"
+Avalara,workday,https://avalara.wd1.myworkdayjobs.com/avalara_careers,true,verified_workday
 Kraken,ashby,kraken,false,disabled_api_404: HTTP 404 from Ashby API (slug may be wrong or migrated)
-Circle,portal,https://www.circle.com/en/careers,false,verified_or_reachable_in_log
+Circle,workday,https://circle.wd1.myworkdayjobs.com/Circle,true,verified_workday
 Gemini (Crypto),portal,https://www.gemini.com/careers,false,verified_or_reachable_in_log
 Wealthfront,lever,wealthfront,false,reclassified_from_log (final_url=https://www.wealthfront.com/careers)
 Marqeta,greenhouse,marqeta,false,disabled_api_404: HTTP 404 from Greenhouse API (slug may be wrong or migrated)
@@ -92,7 +92,7 @@ Temporal Technologies,ashby,temporal,true,verified_or_reachable_in_log
 Twilio,greenhouse,twilio,true,verified_or_reachable_in_log
 Fastly,greenhouse,fastly,true,verified_or_reachable_in_log
 Akamai,portal,https://www.akamai.com/careers,false,"needs_browser_check: HTTP 403 at https://www.akamai.com/careers (possible bot protection/403, broken URL, or auth wall)"
-F5,workday,https://ffive.wd5.myworkdayjobs.com/f5jobs,false,reclassified_from_log (final_url=https://www.f5.com/company/careers)
+F5,workday,https://ffive.wd5.myworkdayjobs.com/f5jobs,true,verified_workday
 Arista Networks,portal,https://www.arista.com/en/careers,false,"needs_browser_check: HTTP 406 at https://www.arista.com/en/careers (possible bot protection/403, broken URL, or auth wall)"
 DigitalOcean,greenhouse,digitalocean,false,disabled_api_404: HTTP 404 from Greenhouse API (slug may be wrong or migrated)
 Netlify,greenhouse,netlify,true,verified_or_reachable_in_log
@@ -107,7 +107,7 @@ Databento,ashby,databento,false,disabled_api_404: HTTP 404 from Ashby API (slug 
 Tigris Data,ashby,tigrisdata,false,disabled_api_404: HTTP 404 from Ashby API (slug may be wrong or migrated)
 dbt Labs,greenhouse,dbtlabs,false,disabled_api_404: HTTP 404 from Greenhouse API (slug may be wrong or migrated)
 Astronomer,greenhouse,astronomer,false,disabled_api_404: HTTP 404 from Greenhouse API (slug may be wrong or migrated)
-CrowdStrike,workday,https://crowdstrike.wd5.myworkdayjobs.com/crowdstrikecareers,false,reclassified_from_log (final_url=https://www.crowdstrike.com/en-us/careers/)
+CrowdStrike,workday,https://crowdstrike.wd5.myworkdayjobs.com/crowdstrikecareers,true,verified_workday
 Okta (Auth0),greenhouse,okta,true,verified_or_reachable_in_log
 Palo Alto Networks,portal,https://jobs.paloaltonetworks.com/,false,verified_or_reachable_in_log
 Zscaler,greenhouse,zscaler,true,verified_or_reachable_in_log
@@ -125,12 +125,12 @@ WatchGuard,portal,https://www.watchguard.com/wgrd-about/careers,false,"needs_bro
 NetSkope,portal,https://www.netskope.com/company/careers,false,verified_or_reachable_in_log
 Huntress,ashby,huntress,false,disabled_api_404: HTTP 404 from Ashby API (slug may be wrong or migrated)
 Fortinet / Lacework,portal,https://www.fortinet.com/corporate/careers,false,verified_or_reachable_in_log
-Expedia Group,workday,https://expedia.wd108.myworkdayjobs.com/en-US/search/introduceYourself,false,reclassified_from_log (final_url=https://careers.expediagroup.com/)
-Zillow,portal,https://www.zillow.com/careers/,false,"needs_browser_check: HTTP 403 at https://www.zillow.com/careers/ (possible bot protection/403, broken URL, or auth wall)"
+Expedia Group,workday,https://expedia.wd108.myworkdayjobs.com/search,true,verified_workday
+Zillow,workday,https://zillow.wd5.myworkdayjobs.com/Zillow_Group_External,true,verified_workday
 Redfin,portal,https://careers.rocket.com/teams/real-estate/,false,"kept_portal_check_bot_or_timeout: HTTP 403 at https://careers.rocket.com/teams/real-estate/ (possible bot protection/403, broken URL, or auth wall)"
 Smartsheet,greenhouse,smartsheet,true,verified_or_reachable_in_log
-T-Mobile,workday,https://tmobile.wd1.myworkdayjobs.com/External/job/Overland-Park-Kansas/XMLNAME-2027-Summer-Human-Resources---Workplace-Experience-Internship_REQ375880/apply,false,reclassified_from_log (final_url=https://careers.t-mobile.com/)
-Nordstrom Technology,workday,https://nordstrom.wd501.myworkdayjobs.com/nordstrom_careers/job/Lynnwood-WA/Retail-Sales-Floor-Support---Golde-Creek-Plaza-Rack_R-904881,false,reclassified_from_log (final_url=https://careers.nordstrom.com/)
+T-Mobile,workday,https://tmobile.wd1.myworkdayjobs.com/External,true,verified_workday
+Nordstrom Technology,workday,https://nordstrom.wd501.myworkdayjobs.com/nordstrom_careers,true,verified_workday
 Starbucks Technology,portal,https://careers.starbucks.com/,false,verified_or_reachable_in_log
 Highspot,greenhouse,highspot,false,disabled_api_404: HTTP 404 from Greenhouse API (slug may be wrong or migrated)
 Outreach,greenhouse,outreach,false,disabled_api_404: HTTP 404 from Greenhouse API (slug may be wrong or migrated)
@@ -144,10 +144,10 @@ REI,portal,https://www.rei.jobs/,false,kept_portal_check_bot_or_timeout: Timeout
 Axon,portal,https://www.axon.com/careers,false,"needs_browser_check: HTTP 403 at https://www.axon.com/careers (possible bot protection/403, broken URL, or auth wall)"
 Kymeta,portal,https://www.kymetacorp.com/careers/,false,verified_or_reachable_in_log
 Aerojet / L3Harris,portal,https://careers.l3harris.com/,false,verified_or_reachable_in_log
-GE Vernova,workday,https://gevernova.wd5.myworkdayjobs.com/Vernova_ExternalSite/job/Schenectady/Manufacturing-Worker---Assembler_R5063036-2/apply,false,reclassified_from_log (final_url=https://careers.gevernova.com/)
-Adobe,portal,https://careers.adobe.com/,false,verified_or_reachable_in_log
+GE Vernova,workday,https://gevernova.wd5.myworkdayjobs.com/Vernova_ExternalSite,true,verified_workday
+Adobe,workday,https://adobe.wd5.myworkdayjobs.com/external_experienced,true,verified_workday
 ServiceNow,portal,https://careers.servicenow.com/,false,verified_or_reachable_in_log
-Workday,workday,https://workday.wd5.myworkdayjobs.com/Workday/?source=Careers_Website,false,reclassified_from_log (final_url=https://www.workday.com/en-us/company/careers/overview.html)
+Workday,workday,https://workday.wd5.myworkdayjobs.com/Workday,true,verified_workday
 HubSpot,portal,https://www.hubspot.com/careers,false,verified_or_reachable_in_log
 Shopify,portal,https://www.shopify.com/careers,false,verified_or_reachable_in_log
 Zoom,portal,https://careers.zoom.us/,false,"kept_portal_check_bot_or_timeout: SSLError: HTTPSConnectionPool(host='careers.zoom.us', port=443): Max retries exceeded with url: / (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: self-signed certificate (_ssl.c:1010)')))"
@@ -165,7 +165,7 @@ SpaceX (Starlink),portal,https://www.spacex.com/careers,false,verified_or_reacha
 Blue Origin,portal,https://www.blueorigin.com/careers,false,verified_or_reachable_in_log
 Zoox,portal,https://zoox.com/careers,false,verified_or_reachable_in_log
 Amazon Kuiper,portal,https://www.amazon.jobs/en/teams/project-kuiper,false,verified_or_reachable_in_log
-Boeing,workday,https://boeing.wd1.myworkdayjobs.com/en-US/EXTERNAL_CAREERS/login,false,reclassified_from_log (final_url=https://jobs.boeing.com/)
+Boeing,workday,https://boeing.wd1.myworkdayjobs.com/EXTERNAL_CAREERS,true,verified_workday
 Relativity Space,greenhouse,relativity,true,verified_or_reachable_in_log
 Anduril Industries,greenhouse,andurilindustries,true,verified_or_reachable_in_log
 Shield AI,ashby,shieldai,false,disabled_api_404: HTTP 404 from Ashby API (slug may be wrong or migrated)
@@ -195,10 +195,10 @@ Oscar Health,greenhouse,oscar,true,verified_or_reachable_in_log
 Ro,greenhouse,ro,false,disabled_api_404: HTTP 404 from Greenhouse API (slug may be wrong or migrated)
 Headspace,greenhouse,headspace,false,disabled_api_404: HTTP 404 from Greenhouse API (slug may be wrong or migrated)
 Calm,greenhouse,calm,true,verified_or_reachable_in_log
-Tempus AI,workday,https://tempus.wd5.myworkdayjobs.com/Tempus_Careers,false,reclassified_from_log (final_url=https://www.tempus.com/about-us/#careers)
+Tempus AI,workday,https://tempus.wd5.myworkdayjobs.com/Tempus_Careers,true,verified_workday
 Adaptive Biotechnologies,portal,https://www.adaptivebiotech.com/careers/,false,"needs_browser_check: HTTP 404 at https://www.adaptivebiotech.com/careers/ (possible bot protection/403, broken URL, or auth wall)"
 Sana Biotechnology,portal,https://sana.com/careers/,false,verified_or_reachable_in_log
-Seagen / Pfizer,portal,https://www.pfizer.com/about/careers,false,"needs_browser_check: HTTP 403 at https://www.pfizer.com/about/careers (possible bot protection/403, broken URL, or auth wall)"
+Seagen / Pfizer,workday,https://pfizer.wd1.myworkdayjobs.com/PfizerCareers,true,verified_workday
 Accolade,portal,https://www.accolade.com/careers/,false,verified_or_reachable_in_log
 Zocdoc,portal,https://www.zocdoc.com/careers/,false,"needs_browser_check: HTTP 403 at https://www.zocdoc.com/careers/ (possible bot protection/403, broken URL, or auth wall)"
 The Trade Desk,portal,https://careers.thetradedesk.com/,false,verified_or_reachable_in_log

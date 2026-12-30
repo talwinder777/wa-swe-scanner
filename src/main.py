@@ -5,7 +5,7 @@ from datetime import datetime, timezone
 from pathlib import Path
 
 from db import init_db, is_new_job, save_job
-from fetchers.ats import fetch_apple, fetch_ashby, fetch_greenhouse
+from fetchers.ats import fetch_apple, fetch_ashby, fetch_greenhouse, fetch_workday
 from rank_ollama import score_job
 
 SOURCES_CSV = Path("data/company_sources_final-v3.csv")
@@ -72,6 +72,8 @@ def fetch_company(row: dict) -> list[dict]:
         return fetch_ashby(company, slug)
     elif ats_type == "apple":
         return fetch_apple(company, slug)
+    elif ats_type == "workday":
+        return fetch_workday(company, slug)
     return []
 
 
